@@ -1,0 +1,25 @@
+{
+  "name": "pjx-2d-platforming-sandbox",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A browser sandbox for tight, agile 2D platforming.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "knip": "knip",
+    "check": "tsc --noEmit && vitest run && npm run knip && vite build"
+  },
+  "dependencies": {
+    "pixi.js": "^8.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "knip": "^6.59.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

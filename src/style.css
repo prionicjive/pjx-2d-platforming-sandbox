@@ -1,0 +1,22 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #141626; color: #dfe3ff; font: 13px/1.4 system-ui, sans-serif; }
+body { display: flex; }
+#game { flex: 1; min-width: 0; height: 100%; position: relative; overflow: hidden; }
+#game canvas { display: block; }
+[hidden] { display: none !important; }
+
+.hint { position: absolute; left: 16px; bottom: 12px; margin: 0; color: #aab2ea; pointer-events: none; }
+.failure { margin: auto; padding: 24px; max-width: 480px; font-size: 16px; }
+
+.panel { width: 290px; box-sizing: border-box; padding: 12px; overflow-y: auto; background: #1d2036; }
+.panel .row { display: flex; gap: 6px; margin-bottom: 6px; }
+.panel .row > * { flex: 1; min-width: 0; }
+.panel button, .panel select, .panel input[type='text'] {
+  padding: 5px 8px; border: 1px solid #454c7c; border-radius: 6px; background: #2a2f50; color: inherit; font: inherit;
+}
+.panel button:disabled { opacity: 0.45; }
+.panel .message { margin: 0; color: #ffcf8f; }
+.panel .message:not(:empty) { margin: 8px 0; }
+.panel .readings { margin: 8px 0; white-space: pre-line; color: #aab2ea; font-variant-numeric: tabular-nums; }
+.panel h2 { margin: 14px 0 4px; font-size: 13px; color: #ffb454; }
+.panel label { display: grid; grid-template-columns: 1fr auto; margin-bottom: 4px; }
+.panel label input { grid-column: 1 / -1; width: 100%; margin: 2px 0; accent-color: #ffb454; }
